@@ -1,0 +1,24 @@
+ORDER FLOW REGRESSION – SOLVED SUBMISSION
+
+Dataset: OrderFlow_Regression_Data (1).csv
+Rows: 12
+
+Objective:
+Model execution time using the number of detected faults and covered requirements.
+
+Feature engineering:
+- Fault_Count = number of semicolon-separated faults in each test case.
+- Requirement_Count = number of semicolon-separated requirements in each test case.
+
+Linear regression:
+Execution_Time = 0.7699
+              + (0.9823 × Fault_Count)
+              + (0.4602 × Requirement_Count)
+
+Training metrics:
+R²   = 0.8660
+MAE  = 0.4764 minutes
+RMSE = 0.5875 minutes
+
+Important:
+Only 12 observations are available, so this fit is descriptive and should not be presented as strong out-of-sample validation.
